@@ -1,0 +1,62 @@
+[
+  {
+    "sender": "john.doe@company.com",
+    "subject": "Q4 Team Meeting - Budget Review",
+    "body": "Hi team, I'd like to schedule our quarterly budget review meeting for next Thursday at 2 PM. Please review the attached financial reports before the meeting. We'll discuss the Q4 budget allocations, projected expenses, and resource planning for the next quarter. Let me know if you have any conflicts with this time. Looking forward to seeing everyone there."
+  },
+  {
+    "sender": "billing@cloudservices.com",
+    "subject": "Invoice #12345 - December 2024",
+    "body": "Dear valued customer, Your invoice for December 2024 is now available. Amount due: $1,299.00. Payment is due by January 15, 2025. This invoice includes: Cloud hosting ($899), Additional storage ($200), Premium support ($200). You can view and download your invoice from your account dashboard. Thank you for your business."
+  },
+  {
+    "sender": "support@techhelp.com",
+    "subject": "Re: Unable to login to account",
+    "body": "Hello, Thank you for contacting our support team. We've investigated the login issue you reported. It appears your account was temporarily locked due to multiple failed login attempts. We've reset your password and sent a new temporary password to your registered email. Please log in using the temporary password and update it to something secure. If you continue experiencing issues, please reply to this email. Best regards, Tech Support Team"
+  },
+  {
+    "sender": "newsletter@techcrunch.com",
+    "subject": "Daily Tech News Digest - AI Breakthroughs",
+    "body": "Today's top stories: 1) New AI model surpasses GPT-4 in coding benchmarks. 2) Major tech company announces layoffs affecting 10,000 employees. 3) Cryptocurrency market sees unexpected surge. 4) New smartphone with revolutionary battery technology. 5) Cloud computing costs expected to rise in 2025. Read more at our website."
+  },
+  {
+    "sender": "sarah.chen@company.com",
+    "subject": "Project Alpha Status Update",
+    "body": "Team, I wanted to provide a quick update on Project Alpha. We've completed the design phase and are moving into development. The timeline is still on track for a March launch. However, we need to address some technical challenges with the API integration. I've scheduled a meeting with the dev team for tomorrow. Please review the technical specs document I shared yesterday. Thanks for all your hard work!"
+  },
+  {
+    "sender": "mom@family.com",
+    "subject": "Dinner this Sunday?",
+    "body": "Hi sweetie, Hope you're doing well! Your dad and I were wondering if you'd like to come over for dinner this Sunday around 6 PM. I'm making your favorite lasagna. Your sister will be there too with her new boyfriend. It would be great to have the whole family together. Let me know if you can make it. Love, Mom"
+  },
+  {
+    "sender": "hr@company.com",
+    "subject": "Important: Annual Performance Review",
+    "body": "Dear Employee, This is a reminder that your annual performance review is scheduled for January 20, 2025 at 10:00 AM. Please complete the self-assessment form by January 15th. The meeting will be held in Conference Room B with your direct manager. We will discuss your achievements, goals, and development plan for the upcoming year. Please prepare any questions or topics you'd like to address. HR Department"
+  },
+  {
+    "sender": "accounts@vendor.com",
+    "subject": "Payment Overdue - Invoice #9876",
+    "body": "URGENT: Your payment for Invoice #9876 is now 15 days overdue. Amount due: $5,450.00. Original due date: December 31, 2024. Please remit payment immediately to avoid service interruption. If payment has been sent, please provide transaction details. Contact our accounts team at accounts@vendor.com or call 555-0123. Late fees may apply."
+  },
+  {
+    "sender": "events@conference.com",
+    "subject": "You're Invited: Developer Conference 2025",
+    "body": "Join us for the biggest developer conference of the year! February 15-17, 2025 in San Francisco. Features: 50+ speakers, hands-on workshops, networking events, and exclusive product launches. Early bird discount: 30% off until January 31st. Register now at conference.com/register. Don't miss this opportunity to connect with industry leaders and learn about cutting-edge technologies."
+  },
+  {
+    "sender": "security@bank.com",
+    "subject": "Suspicious Activity Alert",
+    "body": "We detected unusual activity on your account. Transaction: $2,500 purchase at Electronics Store in Chicago on January 10, 2025 at 3:45 PM. If this was you, no action needed. If you did NOT authorize this transaction, please contact us immediately at 1-800-555-BANK or reply to this email. Your account security is our priority. We may temporarily freeze your card pending verification."
+  },
+  {
+    "sender": "recruiter@techjobs.com",
+    "subject": "Senior Software Engineer Opportunity",
+    "body": "Hello, I came across your profile and think you'd be a great fit for a Senior Software Engineer role at a leading fintech company. Position: Senior Software Engineer. Location: Remote/Hybrid. Salary: $150k-$200k. Requirements: 5+ years experience, React, Node.js, cloud platforms. Benefits include stock options, unlimited PTO, and comprehensive health coverage. Are you open to discussing this opportunity? Best regards, Jane Smith - Tech Recruiter"
+  },
+  {
+    "sender": "legal@company.com",
+    "subject": "Contract Review Required - NDA",
+    "body": "Hello, Please review the attached Non-Disclosure Agreement (NDA) for our upcoming partnership with XYZ Corporation. This is time-sensitive as we need your signature by end of week. The NDA covers confidential information sharing, intellectual property rights, and non-compete clauses. Please read carefully and let me know if you have any concerns or questions. Once approved, please sign and return via DocuSign. Legal Department"
+  }
+]
